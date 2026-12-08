@@ -1,12 +1,12 @@
 # 手套发射器（Glove Launcher）
 
-桌面悬浮小玩具：启动后屏幕底部出现一只金色手套，按空格朝鼠标方向发射会跳舞的小浣熊，Shift+空格打响指随机清掉一半。
+桌面悬浮小玩具：启动后屏幕底部出现一只金色手套，按空格朝鼠标方向发射会跳舞的小浣熊，回车（Enter）打响指随机清掉一半。
 
 > 本仓库只放安装包，源码不公开。
 
 ## 下载
 
-到 [Releases](/Chen202301/glove-launcher-releases/releases/latest) 下载对应版本：
+到 [Releases](https://github.com/Chen202301/glove-launcher-releases/releases/latest) 下载对应版本：
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ xattr -cr "/Applications/手套发射器.app"
 | 操作 | 效果 |
 | --- | --- |
 | 空格（按住连发） | 发射浣熊，按住会逐渐加速到 15 只/秒 |
-| Shift + 空格 | 打响指，随机清掉一半 |
+| 回车 Enter（也兼容 Shift+空格） | 打响指，随机清掉一半 |
 | 右键手套 | 换发射物 / 音乐音效 / 手套大小 / 改快捷键 / 退出 |
 | 左键拖动手套 | 移动位置 |
 
