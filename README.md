@@ -6,7 +6,7 @@
 
 ## 下载
 
-到 [Releases](../../releases/latest) 下载对应版本：
+到 [Releases](/Chen202301/glove-launcher-releases/releases/latest) 下载对应版本：
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
